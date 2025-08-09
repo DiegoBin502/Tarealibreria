@@ -1,0 +1,4 @@
+C:\Users\diego\Desktop\Tarea en clase\obj\Debug\net10.0\Tarea en clase.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\diego\Desktop\Tarea en clase\obj\Debug\net10.0\Tarea en clase.AssemblyInfoInputs.cache
+C:\Users\diego\Desktop\Tarea en clase\obj\Debug\net10.0\Tarea en clase.AssemblyInfo.cs
+C:\Users\diego\Desktop\Tarea en clase\obj\Debug\net10.0\Tarea en clase.csproj.CoreCompileInputs.cache
